@@ -1,0 +1,19 @@
+import random
+
+min_value = 1
+max_value = 100
+
+random_number = random.randint(min_value, max_value)
+print(f"The random number is: {random_number}")
+
+if random_number % 2 == 0:
+    print("The random number is even.")
+else:
+    print("The random number is odd.")
+
+for i in range(2, random_number):
+    if random_number % i == 0:
+        print(f"{random_number} is not a prime number.")
+        break
+else:
+    print(f"{random_number} is a prime number.")
